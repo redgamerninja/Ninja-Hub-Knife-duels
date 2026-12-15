@@ -1,6 +1,1 @@
---[[
-    ur trying to steal my script lil bro even though its keyless
-    nice try though
-]]
-
 loadstring(game:HttpGet("https://flowauth.net/v1/loaders/2ebaa0388e76d1cd0ebb057d110c8ba5.lua"))()
